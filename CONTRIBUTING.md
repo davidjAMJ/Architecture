@@ -35,3 +35,8 @@ If you spot a bug, please include reproduction steps, expected vs. actual behavi
 ## Questions
 
 If you are unsure about anything, open a draft pull request or start a discussion in GitHub to get feedback early.
+
+## task 2
+Do not push branches to the org repo. Fork → clone → add upstream → PR into next-release.
+Reference issues as #.
+
